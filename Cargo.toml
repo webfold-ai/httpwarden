@@ -1,0 +1,18 @@
+[package]
+name = "wardenfold"
+version = "0.1.0"
+edition = "2021"
+description = "A bounded, real, pure-Rust HTTP request-inspection engine (SQLi/XSS/path-traversal/command-injection) — not OWASP CRS parity, real coverage of the highest-signal cases across its four rule categories"
+license = "Apache-2.0"
+
+[dependencies]
+# Optional: implements `relayfold_agents::Agent` so this engine runs as a real out-of-process
+# WAF agent over relayfold-agents' UDS protocol, dogfooding that crate's first real consumer.
+relayfold-agents = { git = "https://github.com/Ptyktos/relayfold-agents.git", branch = "main", optional = true }
+
+[features]
+default = []
+agent = ["dep:relayfold-agents"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
