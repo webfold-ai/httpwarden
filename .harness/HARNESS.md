@@ -1,4 +1,4 @@
-# Harness — Fix wardenfold rule severities and tests
+# Harness — verify wardenfold
 
 repo: /home/ctown/projects/wardenfold · phase: Planning
 

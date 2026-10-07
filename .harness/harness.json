@@ -1,5 +1,5 @@
 {
-  "task": "Fix wardenfold rule severities and tests",
+  "task": "verify wardenfold",
   "repo_root": "/home/ctown/projects/wardenfold",
   "created_by": "syndesi harness",
   "phase": "Planning",
@@ -186,8 +186,8 @@
       "blocking": true
     }
   ],
-  "created_unix": 1790212556,
-  "task_hash": "f546c16205d71397",
+  "created_unix": 1790212827,
+  "task_hash": "8046d6496d4df22a",
   "sources": [
     {
       "path": "/home/ctown/.config/opencode/AGENTS.md",
