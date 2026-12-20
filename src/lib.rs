@@ -1,6 +1,6 @@
 //! `wardenfold` — a bounded, real, pure-Rust HTTP request-inspection engine (SQLi/XSS/path-
 //! traversal/command-injection), filling the gap identified researching github.com/zentinelproxy:
-//! we had zero HTTP-layer WAF anywhere in the stack. `sangsec` is host/EDR log-and-process
+//! we had zero HTTP-layer WAF anywhere in the stack. `talon` is host/EDR log-and-process
 //! detection (Sigma/Wazuh/YARA-shaped rules over system events), not web-request inspection —
 //! a genuinely different domain despite both being "security rule engines". bedrock's own
 //! `native_lib.rs` feature-parity table cites "WAF / `guard` — `sang guard` (separate tool,

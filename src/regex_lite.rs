@@ -1,7 +1,7 @@
-//! Ported verbatim from `sangsec::regex_lite` (github.com/Ptyktos/sangsec, MIT OR Apache-2.0 —
+//! Ported verbatim from `talon::regex_lite` (github.com/Ptyktos/talon, MIT OR Apache-2.0 —
 //! compatible with this crate's Apache-2.0), not reimplemented: it is already exactly the
 //! zero-dep, alternation/class/quantifier-capable search engine wardenfold's rule set needs, and
-//! sangsec is a heavy dependency (modelfold, verdict, tracing-subscriber, serde_json) to pull in
+//! talon is a heavy dependency (modelfold, verdict, tracing-subscriber, serde_json) to pull in
 //! just for these ~300 lines. **Adversarial-input caveat, disclosed and not present in the
 //! original**: this engine was built and verified against trusted Sigma/Wazuh log-line corpora,
 //! not attacker-controlled HTTP input — its backtracking matcher has no complexity bound, so a
